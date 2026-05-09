@@ -1,0 +1,11 @@
+{
+    "name": "Typola",
+    "version": "1.9.5",
+    "main": "main.node",
+    "family": "abnerworks",
+    "private": true,
+    "author": "typola.io",
+    "homepage": "https://typola.io",
+    "concat": "hi@typola.io",
+    "releaseId": "b20995f3"
+}
